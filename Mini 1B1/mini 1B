@@ -1,0 +1,15 @@
+<?php
+$beginFuel = 120; 
+$launchFuel = 35;
+$navFuel = 18;
+$landfuel = 12;
+$totalFuel = $beginFuel - ($launchFuel - $navFuel - $landfuel);
+if ($totalFuel >= 50) {
+    $missionStatus = "Mission Ready.";
+} elseif ($totalFuel < 25 AND $totalFuel > 49) {
+    $missionStatus = "Fuel Warning.";
+} else {
+    $missionStatus = "Return to Base.";
+}
+echo $missionStatus
+?>
