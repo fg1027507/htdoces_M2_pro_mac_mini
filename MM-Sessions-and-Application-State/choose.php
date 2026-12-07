@@ -1,7 +1,7 @@
 <?php
 // Add your PHP code here.
 session_start();
-$_SESSION['name'] = "";
+$_SESSION['name'] = "Nova";
 ?>
 <!DOCTYPE html>
 <html lang="en">
